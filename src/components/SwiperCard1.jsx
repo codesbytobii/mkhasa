@@ -1,8 +1,8 @@
 import Link from "next/link";
 // import image1 from "../assets/images/slide1desk.webp";
 // import image1mob from "../assets/images/slide1mob.jpeg";
-import image1 from "../assets/images/desktopRay.webp";
-import image1mob from "../assets/images/rayhaan.webp";
+import image1 from "../assets/images/maskoff_desktop.webp";
+import image1mob from "../assets/images/maskoff.webp";
 import { toProductPath } from "../utils/paths";
 
 export const SwiperCard1 = () => {

@@ -7,7 +7,7 @@ import { SwiperCard } from "./SwiperCard";
 import { SwiperCard1 } from "./SwiperCard1";
 // import { SwiperCard2 } from "./SwiperCard2";
 // import { SwiperCard3 } from "./SwiperCard3";
-import { SwiperCard4 } from "./SwiperCard4";
+// import { SwiperCard4 } from "./SwiperCard4";
 import { SwiperCard5 } from "./SwiperCard5";
 // import { SwiperCard6 } from "./SwiperCard6"; 
 import { SwiperCard7 } from "./SwiperCard7";
@@ -59,7 +59,7 @@ export const SwiperElem = () => {
       >
 
 
-        <swiper-slide
+        {/* <swiper-slide
           style={{
             borderRadius: 24,
             overflow: "hidden",
@@ -68,7 +68,7 @@ export const SwiperElem = () => {
           <div className="h-[273px] md:h-[434px] ">
             <SwiperCard4 />
           </div>
-        </swiper-slide>
+        </swiper-slide> */}
         <swiper-slide
           style={{
             borderRadius: 24,

@@ -1,8 +1,8 @@
 
 import image4 from "../assets/images/slide4desk.webp";
 import image4mob from "../assets/images/slide4mob.webp";
-import desktopHero from "../assets/images/blackfriday3desktop.webp";
-import mobileHero from "../assets/images/blackfriday3mobile.webp";
+import desktopHero from "../assets/images/baraonda_desktop.webp";
+import mobileHero from "../assets/images/baraonda.webp";
 import Link from "next/link";
 import { toProductPath } from "../utils/paths";
 export const SwiperCard5 = () => {

@@ -1,6 +1,4 @@
-// import image5 from "../assets/images/slide5desk.webp";
-// import image5mob from "../assets/images/slide5mob.jpeg";
-import image5 from "../assets/images/desktopMyk.webp";
+import image5 from "../assets/images/mykonos_desktop.webp";
 import image5mob from "../assets/images/mykonos.webp";
 import Link from "next/link";
 import { toProductPath } from "../utils/paths";

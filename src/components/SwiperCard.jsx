@@ -1,8 +1,6 @@
 import Link from "next/link";
-import image2 from "../assets/images/slide2desk.webp";
-import image2mob from "../assets/images/slide2mob.jpeg";
-import desktopHero from "../assets/images/hero_banner.webp";
-import mobileHero from "../assets/images/hero_banner_mobile.webp";
+import desktopHero from "../assets/images/tomford_desktop.webp";
+import mobileHero from "../assets/images/tomford.webp";
 import { toProductPath } from "../utils/paths";
 // import amberDesktop from "../assets/images/hero section desktop (5).jpg";
 
