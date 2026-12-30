@@ -7,7 +7,7 @@ import { SwiperCard } from "./SwiperCard";
 import { SwiperCard1 } from "./SwiperCard1";
 // import { SwiperCard2 } from "./SwiperCard2";
 // import { SwiperCard3 } from "./SwiperCard3";
-// import { SwiperCard4 } from "./SwiperCard4";
+import { SwiperCard4 } from "./SwiperCard4";
 import { SwiperCard5 } from "./SwiperCard5";
 // import { SwiperCard6 } from "./SwiperCard6"; 
 import { SwiperCard7 } from "./SwiperCard7";
@@ -59,7 +59,7 @@ export const SwiperElem = () => {
       >
 
 
-        {/* <swiper-slide
+        <swiper-slide
           style={{
             borderRadius: 24,
             overflow: "hidden",
@@ -68,7 +68,7 @@ export const SwiperElem = () => {
           <div className="h-[273px] md:h-[434px] ">
             <SwiperCard4 />
           </div>
-        </swiper-slide> */}
+        </swiper-slide>
         <swiper-slide
           style={{
             borderRadius: 24,
@@ -80,7 +80,7 @@ export const SwiperElem = () => {
           </div>
         </swiper-slide>
         
-        <swiper-slide
+        {/* <swiper-slide
           style={{
             borderRadius: 24,
             overflow: "hidden",
@@ -89,8 +89,8 @@ export const SwiperElem = () => {
           <div className="h-[273px] md:h-[434px] ">
             <SwiperCard />
           </div>
-        </swiper-slide>
-        <swiper-slide
+        </swiper-slide> */}
+        {/* <swiper-slide
           style={{
             borderRadius: 24,
             overflow: "hidden",
@@ -99,8 +99,8 @@ export const SwiperElem = () => {
           <div className="h-[273px] md:h-[434px] ">
             <SwiperCard7 />
           </div>
-        </swiper-slide>
-        <swiper-slide
+        </swiper-slide> */}
+        {/* <swiper-slide
           style={{
             borderRadius: 24,
             overflow: "hidden",
@@ -109,7 +109,7 @@ export const SwiperElem = () => {
           <div className="h-[273px] md:h-[434px] ">
             <SwiperCard1 />
           </div>
-        </swiper-slide>
+        </swiper-slide> */}
       </swiper-container>
 
       <button className="swiper-button-prev flex absolute bg-[#3333] w-12 h-12 z-10 left-3 top-1/2 items-center justify-center rounded-full">
