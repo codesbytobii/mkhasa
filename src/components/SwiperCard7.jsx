@@ -1,5 +1,7 @@
-import image5 from "../assets/images/mykonos_desktop.webp";
-import image5mob from "../assets/images/mykonos.webp";
+// import image5 from "../assets/images/mykonos_desktop.webp";
+// import image5mob from "../assets/images/mykonos.webp";
+import image5 from "../assets/images/newyear.webp";
+import image5mob from "../assets/images/newyearmobile.webp";
 import Link from "next/link";
 import { toProductPath } from "../utils/paths";
 export const SwiperCard7 = () => {

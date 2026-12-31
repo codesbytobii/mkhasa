@@ -80,7 +80,7 @@ export const SwiperElem = () => {
           </div>
         </swiper-slide>
         
-        {/* <swiper-slide
+        <swiper-slide
           style={{
             borderRadius: 24,
             overflow: "hidden",
@@ -89,8 +89,8 @@ export const SwiperElem = () => {
           <div className="h-[273px] md:h-[434px] ">
             <SwiperCard />
           </div>
-        </swiper-slide> */}
-        {/* <swiper-slide
+        </swiper-slide>
+        <swiper-slide
           style={{
             borderRadius: 24,
             overflow: "hidden",
@@ -99,7 +99,7 @@ export const SwiperElem = () => {
           <div className="h-[273px] md:h-[434px] ">
             <SwiperCard7 />
           </div>
-        </swiper-slide> */}
+        </swiper-slide>
         {/* <swiper-slide
           style={{
             borderRadius: 24,
