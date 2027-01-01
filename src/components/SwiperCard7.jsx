@@ -12,7 +12,7 @@ export const SwiperCard7 = () => {
 
     <div className="max-h-screen w-full rounded-3xl md:h-screen overflow-y-hidden   ">
       {/* <Link href={toProductPath("Amouage Jubilation 40 Extrait de Parfum 100ml")} style={{ display: "contents" }}> */}
-      <Link href="/brands/mykonos" style={{ display: "contents" }}>
+      <Link href="/" style={{ display: "contents" }}>
         <div className="bg-fifth-card-image h-screen">
           <div className="">
             <img
